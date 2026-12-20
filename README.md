@@ -5,6 +5,7 @@ A project repository for arithmetic.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `arithmetic/`
 - `furry/`
 - `fury/`
